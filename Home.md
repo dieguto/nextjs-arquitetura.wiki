@@ -1,0 +1,4 @@
+Aprendi o que são microsserviços e como eles inspiraram o conceito de micro Front-end, saindo um pouco da arquitetura monolítica, que é a mais comum, e adotando uma arquitetura baseada em componentes separados que juntos integram um bloco só, ou seja, a aplicação em si.
+Também vi como configurar workspaces, como reusar configurações do TypeScript e como usar linters para evitar bugs indesejados e manter a padronização e organização de código.
+Aprendi como configurar o setup de testes utilizando o Jest e o React Testing Library para escrever testes de componentes mais legíveis. Aprendi como usar o Jest Styled Components para ter um feedback visual de seus testes.
+E por fim, você recebi dicas valiosas para lidar com dependências externas e outras configurações importantes para trabalhar com seu time.
